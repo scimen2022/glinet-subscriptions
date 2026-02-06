@@ -1,0 +1,38 @@
+# RU whitelist / primary domains (GL.iNet subscription file)
+# 1 line = 1 domain (root domains cover subdomains)
+
+# Government / state services
+gosuslugi.ru
+esia.gosuslugi.ru
+mos.ru
+kremlin.ru
+government.ru
+nalog.gov.ru
+
+# Search / maps / ecosystem
+yandex.ru
+ya.ru
+yandex.net
+dzen.ru
+2gis.ru
+
+# Marketplaces / classifieds
+ozon.ru
+wildberries.ru
+avito.ru
+
+# Social / portals (local)
+vk.ru
+vk.com
+ok.ru
+mail.ru
+
+# Banks (often whitelisted, but not guaranteed everywhere)
+sberbank.ru
+alfabank.ru
+tbank.ru
+vtb.ru
+
+# Telegram (may NOT work in strict whitelist mode, but include if you want)
+telegram.org
+t.me
